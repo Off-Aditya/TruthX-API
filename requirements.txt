@@ -1,0 +1,10 @@
+flask
+scikit-learn
+pandas
+numpy
+requests
+python-dotenv
+nltk
+tensorflow
+torch
+transformers
